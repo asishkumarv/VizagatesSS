@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF6F0;
+    background-image: radial-gradient(circle at 92% 6%, rgba(224, 62, 45, 0.12) 0%, rgba(250, 246, 240, 0) 45%);
+    min-height: 100vh;
+    color: #231915;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.santa-gradient-btn {
+  background: linear-gradient(135deg, #C81E2B 0%, #E03E2D 100%);
+}
+
+.santa-gradient-btn:hover {
+  background: linear-gradient(135deg, #B51824 0%, #D13323 100%);
+}
+
+.santa-card {
+  background: rgba(255, 253, 249, 0.96);
+  border: 1px solid #EFE7DC;
+  box-shadow: 0 10px 30px -12px rgba(45, 28, 18, 0.08);
+}
+
+.santa-input {
+  background: #FCF9F4;
+  border: 1px solid #E5DBCE;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.santa-input:focus {
+  outline: none;
+  border-color: #C81E2B;
+  box-shadow: 0 0 0 3px rgba(200, 30, 43, 0.12);
+}
